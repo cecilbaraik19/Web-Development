@@ -1,0 +1,5 @@
+thisTuple=('apple','banana','cherry',101)
+print('Tuple Items')
+print(thisTuple[0])
+print(thisTuple[1])
+print(thisTuple[2])
